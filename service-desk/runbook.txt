@@ -1,0 +1,7 @@
+Employee service desk | Fictional practice organization
+
+RB-01 | Reports access
+Employees can request read access to Reports by giving a business reason and confirming submission. A service owner reviews the request. Approval records a decision. Provisioning is a separate service-desk task.
+
+RB-02 | Ticket status
+Give the desk your ticket ID. You can view only your own tickets. An unavailable result can mean the ticket is missing or belongs to another employee.
